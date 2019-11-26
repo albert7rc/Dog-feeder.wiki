@@ -1,0 +1,12 @@
+- 1x Arduino board
+- 1x Arduino nano board
+- 1x Protoboard
+- 1x PIR sensor
+- 1x USB cable
+- 1x Micro USB cable
+- 1x 1k ressistance
+- 1x belt
+- 1x Dog feeder
+- 1x Wireless sensor
+- 1x Vibration motor
+- 
