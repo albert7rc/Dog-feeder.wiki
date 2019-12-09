@@ -4,5 +4,12 @@ This project consist on a dog feeder that warns to dog owner when his dog is hun
 
 Finally, the owner fill dog feeder and get his dog well fed.
 
+1. Index
+2. Components
+3. Schematic circuit
+4. Flow diagram
+5. Video
+6. Reflection
+
 ![](https://github.com/albert7rc/Dog-feeder/blob/master/1.jpg)
 ![](https://github.com/albert7rc/Dog-feeder/blob/master/2.jpg)
